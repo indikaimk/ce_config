@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+
+require_relative '../lib/ce_config.rb'
+
+case ARGV[0]
+when "run"
+  Ce_Config::CLI.run(ARGV[1], ARGV[2], ARGV[3..-1])
+when "apply"
+  put "todo"
+else
+  puts "Unreconized command"
+end
+
+

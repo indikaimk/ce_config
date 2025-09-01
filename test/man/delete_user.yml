@@ -1,0 +1,10 @@
+hosts: hosts.yml
+host_group: poc
+config_mode: true
+commands:
+  - aaa
+  - undo local-user indika1
+  - commit
+# result:
+#   - stdout
+  # - file

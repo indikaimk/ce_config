@@ -1,0 +1,8 @@
+hosts: hosts.yml
+host_group: poc
+commands:
+  - display version
+  - display current-configuration
+# result:
+#   - stdout
+  # - file
